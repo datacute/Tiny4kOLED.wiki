@@ -1,4 +1,4 @@
-Notes from the developer:
+Notes from the developer, 2021-09-25:
 
 I've started the work to better integrate double sized printing, and thought I'd record the process here (for anyone who is interested):
 
