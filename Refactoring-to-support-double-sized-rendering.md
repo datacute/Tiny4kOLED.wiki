@@ -1,3 +1,5 @@
+# Double Sized Character Rendering
+
 Notes from the developer, 2021-09-25:
 
 I've started the work to better integrate double sized printing, and thought I'd record the process here (for anyone who is interested):
@@ -18,4 +20,4 @@ If I'm rendering double size, then character widths double, space characters and
 
 I suspect it'll be smaller and simpler to store a size multiplier (only supporting 1 and 2), always used, rather than more function pointers to render spaces, get character widths, etc.
 
-Speaking of those character width functions... `getChracterWidth` and `getTextWidth` and the like - outside of the internal library usage, they don't currently work for utf-8 characters and unicode fonts.
+Speaking of those character width functions... `getCharacterWidth` and `getTextWidth` and the like - outside of the internal library usage, they don't currently work for utf-8 characters and unicode fonts.
